@@ -6,10 +6,39 @@ title: PENG YUANYUAN | Data Science Portfolio
 # PENG YUANYUAN
 ## Data Science Learning Portfolio
 
-I am a student studying data science and data visualization in CISC7204. This portfolio presents a completed course analysis and documents its methods, findings, limitations and next improvements.
+I am a student studying data science and data visualization in CISC7204. This portfolio presents two completed course projects, an individual regression analysis and a team research project, and documents their methods, findings, limitations and next improvements.
+
+**Projects:** [College tuition and graduate earnings (team project)](#college-tuition-and-graduate-earnings-team-project) · [House price analysis in King County](#house-price-analysis-in-king-county-usa)
 
 ### Technical skills practiced
-Python · pandas · NumPy · Matplotlib · Seaborn · scikit-learn · exploratory data analysis · regression · model evaluation
+Python · pandas · NumPy · Matplotlib · Seaborn · scikit-learn · statsmodels · Plotly Dash · Jupyter · Git and Git LFS · exploratory data analysis · regression · model evaluation · data visualization
+
+## College Tuition and Graduate Earnings (team project)
+**Research question:** Is higher published college tuition associated with higher median earnings seven years after completion at U.S. four-year colleges, and does the association differ between public and private nonprofit institutions?
+
+**Status:** Completed CISC7204 Semester Project, Class F Team 05 (six members), November 2026.
+
+**My role:** team coordinator and dashboard lead. I organised meetings and minutes, reviewed outputs for consistency, built the interactive Plotly Dash dashboard (institution, state-price, field, model-result and methods views), led the final report integration, and published the public repository and final project archive.
+
+The project combines College Scorecard institution and field-of-study data with BLS CPI-U and BEA Regional Price Parities. Tuition from 2011–12 to 2015–16 is aligned with the graduating cohorts and expressed in 2024 dollars. The main analysis covers 1,473 public and private nonprofit institutions; adjusted models use the same 1,230 institutions throughout.
+
+<aside style="border-left:4px solid #26749b;background:#eef6fa;padding:16px 20px;margin:24px 0;" aria-label="Key Takeaways: college tuition project">
+<h3 style="margin-top:0;">Key Takeaways</h3>
+<ul>
+<li><strong>Main finding:</strong> A 10% higher tuition is associated with about 2.5% higher earnings at public colleges and 3.5% at private nonprofits (log-log slopes 0.261 and 0.366).</li>
+<li><strong>After adjustment:</strong> Adding SAT and family income lowers the slopes by about 34% and 43%; adding state price levels lowers them further to 0.153 and 0.166, still above zero.</li>
+<li><strong>By field:</strong> 15 of 16 field-by-sector slopes are positive, but public nursing is essentially flat.</li>
+<li><strong>Main limitation:</strong> These are observational associations across institutions, not the return an individual student would get from paying more.</li>
+</ul>
+</aside>
+
+![Tuition and seven-year earnings by institution type](tuition_vs_earnings.png)
+
+Each point is one college. Both panels share the same log-scale axes, and the shaded bands are 95% confidence intervals, so the two sectors can be compared without exaggerating either slope. The two groups barely overlap in tuition, which is one reason their slopes cannot be told apart statistically.
+
+**Limitation:** Published tuition is not the net price students pay, student background is only partly observed, and an institution's state is only a proxy for where graduates work. Next steps would use net price, student debt and graduates' work locations.
+
+[View the project repository: data, notebook, codebook, figures and dashboard](https://github.com/Pengyuanyuanmo/cisc7204-team05-semester-project)
 
 ## House Price Analysis in King County, USA
 **Research question:** How are house characteristics associated with sale prices, and how well can regression models predict those prices?
